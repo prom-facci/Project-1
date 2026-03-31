@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=DM+Serif+Text:ital@0;1&family=Emblema+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS LINKS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="page-header">
+        <div class="nav-logo"><i class="fa-solid fa-clapperboard"></i></div>
+        <div class="nav-right-group">
+            <nav class="main-nav">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Reviews</a>
+                <a href="#" class="nav-link">Upcoming</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <!-- MAIN -->
+    <main>
+        <!-- HERO -->
+        <section class="hero-section">
+            <!-- Background Video -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-content">
+                <h1>Cinephile Central</h1>
+                <p class="hero-subheadline">
+                    A Home for True Lovers of the Silver Screen. Experience the world of cinema through
+                    in-depth analysis, exclusive stories, and curated reviews delivered straight to your screen.</p>
+                <a href="#latest" class="cta-btn">Read Latest Issue</a>
+            </div>
+            <!-- FEATURES SECTION -->
+        </section>
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2 class="section-title">Why Join Cinephile Central?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-film"></i>
+                        <h3>Expert Reviews</h3>
+                        <p> Honest analysis of latest releases.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-star"></i>
+                        <h3>Exclusive Access</h3>
+                        <p>Interviews with top directors</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-ticket"></i>
+                        <h3>Weekly Lists</h3>
+                        <p>Curated watchlists for every genre.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- TESTIMONIAL SECTION-->
+        <section id="reviews" class="testimonial-section">
+            <div class="container">
+                <h2 class="section-title">Words from the Silver Screen Community</h2>
+                <div class="testimonials-grid">
+                    <blockquote class="testimonial-card">
+                        <p class="review-text">"Cinephile Central has completely changed how I watch movies. The
+                            deep dives are absolute gold."</p>
+                        <cite class="reviewer-name">-Jamie L., Film Student</cite>
+                    </blockquote>
+                    <blockquote class="testimonial-card">
+                        <p class="review-text">"I always look forward to the director spotlights. They provide a
+                            level of insight you can't find anywhere else."</p>
+                        <cite class="reviewer-name">-Alex R., Critic</cite>
+                    </blockquote>
+                    <blockquote class="testimonial-card">
+                        <p class="review-text">"A must-read for any true lover of the art of cinema. The curated
+                            watchlists are always spot on."</p>
+                        <cite class="reviewer-name">-Sam K., Cinephile</cite>
+                    </blockquote>
+                </div>
+                <!--Used assistance of AI for Stat Section Specifics-->
+                <div class="stats-bar">
+                    <div class="stat-item">
+                        <span class="stat-number">15k+</span>
+                        <p>Dedicated Readers</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">300+</span>
+                        <p>Expert Reviews</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100%</span>
+                        <p>Ad-Free Experience</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="about-heading">About Us</h2>
+                <p>Cinephile Central was founded on the belief that cinema is more than just entertainment;
+                    it is a vital art form that shapes our culture and perspective. Our team of passionate
+                    critics and historians is dedicated to peeling back the layers of every film,
+                    offering you a deeper connection to the directors, stories, and history you love.
+                    We strive to foster a community where every frame is appreciated and every voice
+                    in the film world is celebrated.
+                </p>
+            </div>
+        </section>
+        <section id="subscribe" class="final-cta-section">
+            <div class="container">
+                <h2>Ready to Join the Cinephile Community?</h2>
+                <p>Get exclusive reviews, directors spotlights, and history deep-dives delivered straight to your inbox.
+                </p>
+                <a href="#" class="cta-btn">Subscribe Now</a>
+            </div>
+        </section>
+    </main>
+    <!--FOOTER-->
+    <footer class="page-footer">
+        <div class="footer-columns">
+            <div class="footer-col">
+                <p class="footer-tagline"></p>
+            </div>
+            <div>
+                <nav class="footer-nav">
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Videos</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="https://x.com/" aria-label="X">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://instagram.com/" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a> <a href="https://facebook.com/" aria-label="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+        </div>
+        <p>&copy; 2026 Promise Facciponte. Cinephile Central</p>
+    </footer>
+</body>
+
+</html> 
