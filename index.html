@@ -4,13 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Cinephile Central — For True Lovers of the Silver Screen</title>
+
+    <!-- SEO META TAGS -->
+    <meta name="description"
+        content="Cinephile Central is your ultimate destination for film enthusiasts. Discover in-depth reviews, exclusive interviews, and curated watchlists.">
+    <meta name="keywords" content="film, cinema, reviews, interviews, watchlists">
+    <meta name="author" content="Cinephile Central-CMI-3315-002 Web Design">
+    <!--TWITTER TAGS-->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cinephile Central">
+    <meta name="twitter:description" content="Your ultimate destination for film enthusiasts.">
+    <meta name="twitter:image" content="assets/images/twitter-image.jpg">
     <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=DM+Serif+Text:ital@0;1&family=Emblema+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
         rel="stylesheet">
     <!-- ICONS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -20,10 +30,15 @@
 
 <body>
     <!-- HEADER -->
-    <header class="page-header">
-        <div class="nav-logo"><i class="fa-solid fa-clapperboard"></i></div>
+    <header class="page-header" role="banner">
+        <span class="nav-logo"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i></span>
+
+        <input type="checkbox" id="ham-toggle" class="ham-checkbox">
+        <label for="ham-toggle" class="ham-btn" aria-label="Toggle navigation">
+            <span class="hamburger"></span>
+        </label>
         <div class="nav-right-group">
-            <nav class="main-nav">
+            <nav class="main-nav" aria-label="Main navigation">
                 <a href="#" class="nav-link">Home</a>
                 <a href="#" class="nav-link">About</a>
                 <a href="#" class="nav-link">Reviews</a>
@@ -37,7 +52,7 @@
         <!-- HERO -->
         <section class="hero-section">
             <!-- Background Video -->
-            <video class="hero-video" autoplay muted loop playsinline>
+            <video class="hero-video" autoplay muted loop playsinline poster="assets/images/hero-poster.jpg">
                 <source src="assets/videos/hero-video.mp4" type="video/mp4">
             </video>
             <div class="hero-content">
@@ -109,6 +124,37 @@
                 </div>
             </div>
         </section>
+        <!--FAQ SECTION-->
+        <section class="faq-wrapper">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq1">What is Cinephile
+                        Central?</button>
+                    <div id="faq1" class="faq-answer" hidden>
+                        <p>Cinephile Central is a digital publication dedicated to film enthusiasts, offering in-depth
+                            reviews, exclusive interviews, and curated watchlists.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq2">How often is new content
+                        published?</button>
+                    <div id="faq2" class="faq-answer" hidden>
+                        <p>We publish new content weekly, including reviews of the latest releases, director spotlights,
+                            and curated watchlists.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false" aria-controls="faq3">Is there a subscription
+                        fee?</button>
+                    <div id="faq3" class="faq-answer" hidden>
+                        <p>No, Cinephile Central is completely free to access. We are committed to providing an ad-free
+                            experience for all our readers.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- ABOUT -->
         <section id="about" class="about-section">
             <div class="container">
@@ -135,8 +181,7 @@
     <footer class="page-footer">
         <div class="footer-columns">
             <div class="footer-col">
-                <p class="footer-tagline"></p>
-            </div>
+          </div>
             <div>
                 <nav class="footer-nav">
                     <a href="#" class="footer-link">About</a>
@@ -157,6 +202,16 @@
         </div>
         <p>&copy; 2026 Promise Facciponte. Cinephile Central</p>
     </footer>
+    <script>
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const answer = document.getElementById(btn.getAttribute('aria-controls'));
+                const isOpen = btn.getAttribute('aria-expanded') === 'true';
+                btn.setAttribute('aria-expanded', !isOpen);
+                answer.hidden = isOpen;
+            });
+        });
+    </script>
 </body>
 
-</html> 
+</html>
